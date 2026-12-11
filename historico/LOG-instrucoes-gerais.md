@@ -71,3 +71,9 @@ O bloco Geral passou a sugerir outra capacidade somente quando puder indicar o q
 O catálogo mantém os 45 comandos. A revisão define o encerramento de [o], diferencia os planos, prioriza continuidade em [contexto] e preserva os dois nomes de cada par de atalhos. O Montador exporta as definições completas para consulta individual.
 
 Backup integral anterior: [revisao-tags-2026-12-11-7c11226](https://github.com/luetkmeyer/Tags/tree/backup/revisao-tags-2026-12-11-7c11226), no commit [7c11226](https://github.com/luetkmeyer/Tags/commit/7c11226868b2ab01ce6f110a487bbf04dc6d3a14). Nele, Tags.md contém o catálogo e Tags.backup.json contém também o bloco Geral e a configuração do Montador.
+
+## 2026-12-11 — recomendações de modelo, esforço ou modo só a pedido
+
+A seção “Recursos e capacidade” do bloco Geral passa a orientar o uso dos recursos disponíveis e a comunicação breve de limitações concretas e alternativas viáveis. Recomendações de troca de modelo, esforço de raciocínio ou modo de operação dependem de solicitação do usuário.
+
+Versão anterior: [backup do catálogo e das instruções gerais](https://github.com/luetkmeyer/Tags/tree/backup/antes-recursos-sob-pedido-2026-12-11-97459f2) no commit [97459f2](https://github.com/luetkmeyer/Tags/commit/97459f26891dca8afc6ea31dd5cd38ed700fdf65).
