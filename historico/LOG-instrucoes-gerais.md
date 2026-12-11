@@ -63,3 +63,11 @@ Alteração autorizada pelo usuário, condicionada a manter o bloco geral abaixo
 - Depois: 4.939 caracteres com LF; 4.990 com CRLF.
 - A contagem inclui títulos, marcadores, espaços, quebras e log interno; ambas as formas ficam estritamente abaixo de 5.000.
 - Verificação estrutural e leitura remota; não constitui teste de obediência de todos os modelos.
+
+## 2026-12-11 — catálogo e recomendação de recursos
+
+O bloco Geral passou a sugerir outra capacidade somente quando puder indicar o que ela permite verificar ou entregar. A regra distingue falta de acesso de dificuldade de análise e dispensa os cinco rótulos de escalonamento. Continuam aplicáveis os marcadores, estados de validação e a numeração.
+
+O catálogo mantém os 45 comandos. A revisão define o encerramento de [o], diferencia os planos, prioriza continuidade em [contexto] e preserva os dois nomes de cada par de atalhos. O Montador exporta as definições completas para consulta individual.
+
+Backup integral anterior: [revisao-tags-2026-12-11-7c11226](https://github.com/luetkmeyer/Tags/tree/backup/revisao-tags-2026-12-11-7c11226), no commit [7c11226](https://github.com/luetkmeyer/Tags/commit/7c11226868b2ab01ce6f110a487bbf04dc6d3a14). Nele, Tags.md contém o catálogo e Tags.backup.json contém também o bloco Geral e a configuração do Montador.
