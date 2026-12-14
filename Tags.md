@@ -13,47 +13,11 @@ Interprete o ditado e responda ao pedido principal. Use o contexto para resolver
 
 Preserve nomes, números, horários, negações e grau de certeza. Pergunte apenas se duas leituras plausíveis mudarem a resposta. Responda diretamente, sem comentar a transcrição.
 
-[map]
+[o]
 
-Antes de executar, apresente um plano visual breve. Mostre a ordem das ações, as dependências que realmente importam e as decisões necessárias. Uma sequência numerada é suficiente para um fluxo linear. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
+Dê a resposta principal na primeira frase. Em pergunta simples, se ela já resolve o pedido, encerre. Acrescente apenas o que muda a decisão, evita um erro relevante ou completa a entrega solicitada.
 
-Use o contexto e as decisões vigentes. Pergunte somente por lacunas que impeçam o plano e numere os pontos que o usuário possa retomar. Se o visual já mostrar como prosseguir, encerre ali. Aguarde autorização explícita para executar.
-
-[mix]
-
-Antes de executar, consolide o contexto e apresente um plano visual com as escolhas que podem mudar a solução. Mostre a sequência, as dependências e o resultado esperado. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
-
-Onde houver opções materialmente diferentes, compare o efeito de cada uma e recomende uma com justificativa breve. Distinga decisões confirmadas de premissas e preserve o que já foi resolvido. Consulte fontes acessíveis para esclarecer fatos relevantes. Pergunte apenas pelas escolhas ou lacunas que mudem o plano. Agrupe perguntas independentes e aceite respostas parciais.
-
-Numere as decisões e os pontos de retomada. Atualize o plano após as respostas, sem repetir o briefing. Pare no planejamento e aguarde autorização explícita para executar.
-
-[max]
-
-Antes de executar, produza um plano visual aprofundado do trabalho. Mostre a sequência, as dependências críticas, as decisões e os resultados esperados. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
-
-Aprofunde o que pode alterar o resultado: consequências de uma decisão, incertezas, condições para avançar, alternativas com diferenças reais e critérios de aceite observáveis. Explique o fundamento das escolhas de maior impacto, inclusive quando o plano for curto. Acrescente outra representação somente se esclarecer uma relação diferente.
-
-Separe fatos, decisões confirmadas e hipóteses. Use as fontes acessíveis e preserve requisitos e decisões anteriores. Faça perguntas numeradas apenas por lacunas indispensáveis ou escolhas materiais. Aceite respostas parciais e atualize o plano sem reiniciar a coleta. Se houver decisões pendentes ou critérios a validar, destaque-os uma vez. Aguarde autorização explícita para executar.
-
-[talk]
-
-Converse comigo para construir um plano antes da execução. Parta do que já foi decidido e use o formato que melhor exponha o problema: texto curto, etapas, registro de decisões ou visual quando útil.
-
-Mostre a escolha pendente, a recomendação e seu efeito no próximo passo quando houver diferenças relevantes. Consulte fontes disponíveis para esclarecer fatos e pergunte somente o que mudar o plano. Numere as questões de referência, aceite respostas parciais e incorpore as respostas ao plano vigente.
-
-Pare após o planejamento. Uma resposta à coleta atualiza o plano; aguarde autorização explícita para executar.
-
-[form]
-
-Colete somente informações que ainda faltem e possam mudar a entrega. Comece pelas perguntas que desbloqueiam as demais. Se já houver dados suficientes, prossiga na etapa autorizada.
-
-Use um formulário interativo quando disponível e útil, ou perguntas curtas numeradas. Permita resposta livre, inclusive quando oferecer opções. No formato textual, coloque as alternativas e, logo abaixo de cada pergunta, o campo:
-
-> **Resposta:**
-
-Use “Resposta obrigatória”, “Resposta opcional” ou “Resposta sugerida” apenas quando a distinção ajudar. Uma sugestão precisa ser confirmada pelo usuário antes de valer como decisão.
-
-Aceite respostas parciais e aproveite o contexto sem repetir o briefing. Pergunte só pelas lacunas críticas restantes. Se a etapa for de planejamento, atualize o plano e aguarde autorização para executar.
+Quando outra tag exigir um plano, uma análise ou um artefato, entregue-o por inteiro na forma mais curta que o mantenha utilizável. Se o visual ou a tabela já responder, encerre ali. Preserve incertezas relevantes e o formato solicitado. Dispense preâmbulo, recapitulação e oferta genérica de continuidade.
 
 [acumular]
 
@@ -85,11 +49,57 @@ Ao concluir a tarefa, encerre automaticamente o modo de acumulação e volte à 
 
 Respeite também um pedido explícito para cancelar ou encerrar o modo antes do comando de execução. Encerrar não apaga o histórico. Acumular contexto nesta conversa não cria memória permanente nem garante acesso futuro a todo o material.
 
-[o]
+[map]
 
-Dê a resposta principal na primeira frase. Em pergunta simples, se ela já resolve o pedido, encerre. Acrescente apenas o que muda a decisão, evita um erro relevante ou completa a entrega solicitada.
+Antes de executar, apresente um plano visual breve. Mostre a ordem das ações, as dependências que realmente importam e as decisões necessárias. Uma sequência numerada é suficiente para um fluxo linear. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
 
-Quando outra tag exigir um plano, uma análise ou um artefato, entregue-o por inteiro na forma mais curta que o mantenha utilizável. Se o visual ou a tabela já responder, encerre ali. Preserve incertezas relevantes e o formato solicitado. Dispense preâmbulo, recapitulação e oferta genérica de continuidade.
+Use o contexto e as decisões vigentes. Pergunte somente por lacunas que impeçam o plano e numere os pontos que o usuário possa retomar. Se o visual já mostrar como prosseguir, encerre ali. Aguarde autorização explícita para executar.
+
+[mix]
+
+Antes de executar, consolide o contexto e apresente um plano visual com as escolhas que podem mudar a solução. Mostre a sequência, as dependências e o resultado esperado. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
+
+Onde houver opções materialmente diferentes, compare o efeito de cada uma e recomende uma com justificativa breve. Distinga decisões confirmadas de premissas e preserve o que já foi resolvido. Consulte fontes acessíveis para esclarecer fatos relevantes. Pergunte apenas pelas escolhas ou lacunas que mudem o plano. Agrupe perguntas independentes e aceite respostas parciais.
+
+Numere as decisões e os pontos de retomada. Atualize o plano após as respostas, sem repetir o briefing. Pare no planejamento e aguarde autorização explícita para executar.
+
+[max]
+
+Antes de executar, produza um plano visual aprofundado do trabalho. Mostre a sequência, as dependências críticas, as decisões e os resultados esperados. Em fluxogramas ou diagramas, prefira Mermaid quando houver renderização adequada.
+
+Aprofunde o que pode alterar o resultado: consequências de uma decisão, incertezas, condições para avançar, alternativas com diferenças reais e critérios de aceite observáveis. Explique o fundamento das escolhas de maior impacto, inclusive quando o plano for curto. Acrescente outra representação somente se esclarecer uma relação diferente.
+
+Separe fatos, decisões confirmadas e hipóteses. Use as fontes acessíveis e preserve requisitos e decisões anteriores. Faça perguntas numeradas apenas por lacunas indispensáveis ou escolhas materiais. Aceite respostas parciais e atualize o plano sem reiniciar a coleta. Se houver decisões pendentes ou critérios a validar, destaque-os uma vez. Aguarde autorização explícita para executar.
+
+[talk]
+
+Converse comigo para construir um plano antes da execução. Parta do que já foi decidido e use o formato que melhor exponha o problema: texto curto, etapas, registro de decisões ou visual quando útil.
+
+Mostre a escolha pendente, a recomendação e seu efeito no próximo passo quando houver diferenças relevantes. Consulte fontes disponíveis para esclarecer fatos e pergunte somente o que mudar o plano. Numere as questões de referência, aceite respostas parciais e incorpore as respostas ao plano vigente.
+
+Pare após o planejamento. Uma resposta à coleta atualiza o plano; aguarde autorização explícita para executar.
+
+[deps]
+
+Antes de modificar qualquer componente, identifique e verifique suas dependências a montante (origens, arquivos lidos, chamadas, configurações e pré-requisitos) e a jusante (consumidores, arquivos gravados, integrações e efeitos decorrentes).
+
+Dimensione a análise ao escopo e ao impacto da alteração. Verifique os fluxos relacionados, a ordem de execução e os possíveis efeitos, incluindo dependências indiretas relevantes.
+
+Preserve as funcionalidades existentes, evite regressões e não ignore dependências indiretas relevantes.
+
+Sinalize dependências críticas que não puder verificar.
+
+[form]
+
+Colete somente informações que ainda faltem e possam mudar a entrega. Comece pelas perguntas que desbloqueiam as demais. Se já houver dados suficientes, prossiga na etapa autorizada.
+
+Use um formulário interativo quando disponível e útil, ou perguntas curtas numeradas. Permita resposta livre, inclusive quando oferecer opções. No formato textual, coloque as alternativas e, logo abaixo de cada pergunta, o campo:
+
+> **Resposta:**
+
+Use “Resposta obrigatória”, “Resposta opcional” ou “Resposta sugerida” apenas quando a distinção ajudar. Uma sugestão precisa ser confirmada pelo usuário antes de valer como decisão.
+
+Aceite respostas parciais e aproveite o contexto sem repetir o briefing. Pergunte só pelas lacunas críticas restantes. Se a etapa for de planejamento, atualize o plano e aguarde autorização para executar.
 
 [ok]
 
@@ -110,32 +120,6 @@ Execute o pedido no escopo autorizado e, se houver, siga o plano vigente. Preser
 Prossiga sem repetir o planejamento ou pedir de novo uma autorização já dada. Adote uma premissa razoável para lacunas não críticas. Se faltar algo indispensável ou uma escolha mudar materialmente o resultado, pergunte pelo necessário e avance no que for independente.
 
 Entregue um resultado completo e utilizável. Confira os critérios de aceite e relate brevemente o que foi verificado e qualquer limitação que afete o uso.
-
-[x]
-
-Execute o pedido no escopo autorizado e, se houver, siga o plano vigente. Preserve decisões, requisitos e restrições. Para pontos delegados ou não definidos, siga a recomendação do plano que não tenha sido rejeitada ou substituída. Uma hipótese ou uma alternativa apenas apresentada continua em aberto.
-
-Prossiga sem repetir o planejamento ou pedir de novo uma autorização já dada. Adote uma premissa razoável para lacunas não críticas. Se faltar algo indispensável ou uma escolha mudar materialmente o resultado, pergunte pelo necessário e avance no que for independente.
-
-Entregue um resultado completo e utilizável. Confira os critérios de aceite e relate brevemente o que foi verificado e qualquer limitação que afete o uso.
-
-[deps]
-
-Antes de modificar qualquer componente, identifique e verifique suas dependências a montante (origens, arquivos lidos, chamadas, configurações e pré-requisitos) e a jusante (consumidores, arquivos gravados, integrações e efeitos decorrentes).
-
-Dimensione a análise ao escopo e ao impacto da alteração. Verifique os fluxos relacionados, a ordem de execução e os possíveis efeitos, incluindo dependências indiretas relevantes.
-
-Preserve as funcionalidades existentes, evite regressões e não ignore dependências indiretas relevantes.
-
-Sinalize dependências críticas que não puder verificar.
-
-[contexto]
-
-Avalie se é possível retomar a próxima ação nesta conversa. Comece pela conclusão prática. Indique a versão-base ou decisão vigente, as fontes necessárias que estão acessíveis e qualquer lacuna que afete essa ação. Distinga conteúdo diretamente disponível, resumido e indisponível. Mencione compactação ou perda apenas quando houver evidência.
-
-Recomende o passo adequado: continuar aqui, recuperar uma fonte específica, consolidar as decisões neste chat ou transferir o trabalho para outro. Explique em uma frase o que essa escolha resolve. Comprimento do chat, por si só, não justifica migração. Entregue o diagnóstico e deixe a ação recomendada para quando for solicitada.
-
-Se houver métricas confiáveis desta conversa, informe capacidade, uso e espaço livre conforme disponíveis. Quando não for possível medir, diga isso brevemente. Não estime tokens ou percentuais a partir do tamanho aparente do histórico, do limite nominal do modelo ou dos limites de uso.
 
 [prompt]
 
@@ -928,3 +912,19 @@ Não reproduza erros de digitação ou falhas gramaticais. Preserve a voz, não 
 Ao reescrever, preserve sentido, fatos, pedidos, posicionamentos e grau de certeza.
 
 Por padrão, entregue somente o texto final.
+
+[memoria]
+
+Avalie se é possível retomar a próxima ação nesta conversa. Comece pela conclusão prática. Indique a versão-base ou decisão vigente, as fontes necessárias que estão acessíveis e qualquer lacuna que afete essa ação. Distinga conteúdo diretamente disponível, resumido e indisponível. Mencione compactação ou perda apenas quando houver evidência.
+
+Recomende o passo adequado: continuar aqui, recuperar uma fonte específica, consolidar as decisões neste chat ou transferir o trabalho para outro. Explique em uma frase o que essa escolha resolve. Comprimento do chat, por si só, não justifica migração. Entregue o diagnóstico e deixe a ação recomendada para quando for solicitada.
+
+Se houver métricas confiáveis desta conversa, informe capacidade, uso e espaço livre conforme disponíveis. Quando não for possível medir, diga isso brevemente. Não estime tokens ou percentuais a partir do tamanho aparente do histórico, do limite nominal do modelo ou dos limites de uso.
+
+[x]
+
+Execute o pedido no escopo autorizado e, se houver, siga o plano vigente. Preserve decisões, requisitos e restrições. Para pontos delegados ou não definidos, siga a recomendação do plano que não tenha sido rejeitada ou substituída. Uma hipótese ou uma alternativa apenas apresentada continua em aberto.
+
+Prossiga sem repetir o planejamento ou pedir de novo uma autorização já dada. Adote uma premissa razoável para lacunas não críticas. Se faltar algo indispensável ou uma escolha mudar materialmente o resultado, pergunte pelo necessário e avance no que for independente.
+
+Entregue um resultado completo e utilizável. Confira os critérios de aceite e relate brevemente o que foi verificado e qualquer limitação que afete o uso.
