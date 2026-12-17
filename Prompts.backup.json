@@ -1,7 +1,7 @@
 {
   "app": "prompt-library",
   "version": 1,
-  "exportedAt": "2026-11-19T17:04:12.106Z",
+  "exportedAt": "2026-12-17T18:36:28.673Z",
   "data": {
     "prompts": [
       {
@@ -57,6 +57,20 @@
         "id": "prompt-2a9c74bc-d87f-4331-88bd-171a9fa0eb5e",
         "title": "Disponibilidade docente",
         "content": "✅Disponibilidade\n\nOlá pessoal. \n\nPor favor, preencham o formulário de disponibilidade. \n\nhttps://forms.gle/L6UmvcdgY7RSnt666",
+        "category": "trabalho",
+        "labels": []
+      },
+      {
+        "id": "prompt-9a3356cb-3dbe-436f-8e41-395e63874af5",
+        "title": "Protocolos - histórico e conteúdo programático",
+        "content": "Na aba aberta de Acompanhamento de Serviços do SisUnivag, processe todas as linhas de Histórico Escolar Parcial e Conteúdo Programático presentes na lista exibida.\n\nPara cada linha:\n\n1. Abra Funções → Operar.\n2. Em Tramitação, selecione “Receber e Analisar”; em Observação, escreva “Procedimento padrão.” e confirme.\n3. Confira se a situação mudou para “Em Análise”.\n4. Na mesma linha, abra novamente Funções → Operar. Selecione a opção de envio apresentada pelo sistema, escreva “Procedimento padrão.” na observação e confirme.\n5. Confira o resultado do envio antes de passar à próxima linha.\n\nTrate cada linha separadamente, inclusive quando serviços diferentes compartilharem o mesmo número de protocolo. Se uma linha já estiver em análise, confira o histórico e prossiga a partir da situação atual, sem repetir o recebimento.\n\nSe o sistema apresentar destino inesperado, erro ou situação que impeça a continuidade segura, registre a pendência e prossiga nas demais linhas possíveis. Preserve observações relevantes dos solicitantes e destaque no resultado aquelas que possam afetar o atendimento.\n\nAo final, informe a quantidade de linhas processadas, o destino observado, o período e os filtros vigentes na lista, as pendências e o resultado da verificação das linhas restantes. Não amplie o período ou altere os filtros sem instrução.",
+        "category": "trabalho",
+        "labels": []
+      },
+      {
+        "id": "prompt-070dcff5-52a8-4354-9367-80d68e0eadbd",
+        "title": "Protocolo - segunda chamada",
+        "content": "\nNa aba aberta de Acompanhamento de Serviços do SisUnivag, processe todas as linhas de Segunda Chamada presentes na lista exibida.\n\nPara cada linha:\n\n1. Abra Funções → Operar.\n2. Em Tramitação, selecione “Receber e Analisar”; em Observação, escreva “Procedimento padrão.” e confirme.\n3. Confira se a situação mudou para “Em Análise”.\n4. Na mesma linha, abra novamente Funções → Operar. Selecione a opção de envio apresentada pelo sistema, escreva “Procedimento padrão.” na observação e confirme.\n5. Confira o resultado do envio antes de passar à próxima linha.\n\nTrate cada linha separadamente, inclusive quando serviços diferentes compartilharem o mesmo número de protocolo. Se uma linha já estiver em análise, confira o histórico e prossiga a partir da situação atual, sem repetir o recebimento.\n\nSe o sistema apresentar mais de um destino de envio e não houver indicação suficiente para escolhê-lo, registre a pendência e prossiga nas demais linhas possíveis. Faça o mesmo diante de erro ou situação que impeça a continuidade segura.\n\nPreserve observações relevantes dos solicitantes e destaque no resultado aquelas que possam afetar o atendimento.\n\nAo final, informe a quantidade de linhas processadas, o destino observado, o período e os filtros vigentes na lista, as pendências e o resultado da verificação das linhas restantes. Não amplie o período ou altere os filtros sem instrução.",
         "category": "trabalho",
         "labels": []
       },
